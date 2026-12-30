@@ -2,7 +2,7 @@
 
 An SOS button that works with no cell signal. Press it, and a pocket LoRa radio sends its GPS position to a rescue team's receiver. The message is encrypted, checked for tampering, limited to registered radios and protected against replay. No internet, no towers.
 
-**[See the exhibit: Signal Without Towers ↗](https://kuristo-lora.kuristo-site.workers.dev)**. A one-page field manual: how an SOS gets from button to rescuer, the four attacks it stops, the range test and the hardware.
+**[See the project site: SOS without signal ↗](https://sos.kuristo.my)**. A one-page field manual: how an SOS gets from button to rescuer, the four attacks it stops, the range test and the hardware.
 
 | Sender ready | SOS pressed | Sent | Receiver ready | SOS received |
 |---|---|---|---|---|
